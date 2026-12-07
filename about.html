@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Decor Inspo</title>
+    <meta name="description" content="Learn more about Decor Inspo, our mission, and how we curate unique office and gaming setup decor.">
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .about-hero {
+            padding-top: 140px;
+            padding-bottom: 60px;
+            background-color: var(--bg-light);
+            text-align: center;
+        }
+        .about-hero h1 {
+            font-family: var(--font-heading);
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+        .about-hero p {
+            max-width: 650px;
+            margin: 0 auto;
+            color: var(--text-light);
+            font-size: 1.15rem;
+        }
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 2rem;
+        }
+        .value-card {
+            background: #fff;
+            padding: 35px 25px;
+            border-radius: 8px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+            text-align: center;
+        }
+        .value-card i {
+            font-size: 2rem;
+            color: var(--secondary-color);
+            margin-bottom: 1rem;
+        }
+        .value-card h3 {
+            font-family: var(--font-heading);
+            font-size: 1.35rem;
+            color: var(--primary-color);
+            margin-bottom: 0.75rem;
+        }
+        .value-card p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+        @media (max-width: 900px) {
+            .values-grid {
+                grid-template-columns: 1fr;
+            }
+            .about-hero h1 {
+                font-size: 2.3rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">Decor <span>Inspo</span></a>
+            <nav class="nav-links">
+                <a href="index.html#home">Home</a>
+                <a href="index.html#collection">Curated Collection</a>
+                <a href="about.html">About Us</a>
+                <a href="index.html#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="about-hero">
+        <div class="container">
+            <h1>About Decor Inspo</h1>
+            <p>We believe your workspace and gaming setup should be more than functional—they should tell a story and inspire you every day.</p>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container about-flex">
+            <div class="about-text">
+                <h2 class="section-title text-left">Our Story</h2>
+                <p><strong>Decor Inspo</strong> started with a simple observation: most home office and gaming setups look the same. While sleek minimalism and RGB strips have their place, we wanted to celebrate the details that make a space truly personal.</p>
+                <p>From rustic ship wheel wall decor and nautical accents to eclectic lighting and botanical touches, we scour the web to curate standout pieces that bring character to desks, studios, and battle stations.</p>
+                <p>Whether you're optimizing a quiet corner for deep work or building an immersive gaming sanctuary, our goal is to spark ideas you won't find in a standard catalog.</p>
+            </div>
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=600&q=80" alt="Curated workspace">
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title">What We Focus On</h2>
+            <div class="values-grid">
+                <div class="value-card">
+                    <i class="fa-solid fa-compass"></i>
+                    <h3>Niche Curation</h3>
+                    <p>We highlight distinctive, conversation-starting pieces—from vintage maritime decor to modern industrial accents.</p>
+                </div>
+                <div class="value-card">
+                    <i class="fa-solid fa-desktop"></i>
+                    <h3>Form Meets Function</h3>
+                    <p>Every setup idea balances visual appeal with everyday comfort, organization, and workflow.</p>
+                </div>
+                <div class="value-card">
+                    <i class="fa-brands fa-pinterest"></i>
+                    <h3>Visual Inspiration</h3>
+                    <p>We organize our finds into themed boards so you can easily save, compare, and plan your next room upgrade.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h3>Decor <span>Inspo</span></h3>
+                <p>Curating inspiration for modern workers and passionate gamers.</p>
+                <div class="social-links">
+                    <a href="https://pinterest.com/" target="_blank"><i class="fa-brands fa-pinterest"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="index.html#collection">Collection</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <p><i class="fa-solid fa-envelope"></i> hello@decorinspo.com</p>
+                <p><i class="fa-solid fa-location-dot"></i> 123 Creator Blvd, Suite 100<br>Los Angeles, CA 90012</p>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 Decor Inspo. All rights reserved.</p>
+            <div class="legal-links">
+                <a href="privacy-policy.html">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
